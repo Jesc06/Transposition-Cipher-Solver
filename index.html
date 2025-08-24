@@ -1,0 +1,61 @@
+<!DOCTYPE html><html><head>
+    <title>Transposition Cipher Solver Helper</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <link rel="stylesheet" href="css/dragme.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery-1.4.4.js" type="text/javascript"></script>
+    <script src="js/jquery-ui.min.js" type="text/javascript"></script>
+    <link type="text/css" href="css/jquery-ui.css" rel="stylesheet">
+    <script type="text/javascript" src="js/dragtable.js"></script>
+    <script type="text/javascript" src="js/transHelper.js"></script>
+    <meta name="description" content="A simple tool to interactively decipher the standard transposition cipher">
+    <meta name="author" content="Tim Holman">
+</head>
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <h1>Transposition Cipher Solver</h1>
+        </div>
+        <div class="info">
+            This is a little tool to help decrypt transposition ciphers in the
+            horizontal column switching format. Obviously this tool wont just
+            solve your cipher for you, you will have to work for it. Luckily for
+            you though, its very simple. Firstly, Enter your cipher text in the
+            textarea below, pick a period (any number) and press (re) load
+            table.
+        </div>
+        <div id="input">
+            <textarea id="inputText" rows="7" cols="20" placeholder="Enter the encrypted text here"></textarea>
+            <br>
+
+            Proposed Key length: <input type="number" id="keylength">
+            <button id="saveText" onclick="LoadDataForTable()">
+                (re)load table
+            </button>
+        </div>
+
+        <div id="holders">
+            <div id="infoholder"></div>
+            <div id="movableTable">
+                <div id="tableHold"></div>
+            </div>
+            <div id="currentTextHold"></div>
+        </div>
+
+        <div id="footer">
+            Transposition Cipher Solver v0.8 |
+            <a href="https://tholman.com">Tim Holman</a>
+            |
+            <a href="https://github.com/jebaird/dragtable">Using Dragtable</a>
+        </div>
+    </div>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-Y6742VNR4P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-Y6742VNR4P');
+</script>
+</body></html>

@@ -1,0 +1,77 @@
+root { 
+    display: block;
+}
+
+h1{
+	padding: 0px;
+	margin: 0px;
+}
+
+body {
+	margin: 0px;
+	padding: 0px;
+	border: none;
+    line-height:22px;
+    height: 100%;
+	background-color: lightBlue;
+}
+
+#wrapper {
+	width: 900px;
+	margin: auto auto;
+	background-color: #ffffff;
+        min-height: 100%;
+}
+
+#header{
+	text-align: center;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	background-color: #ffffff;
+}
+
+.info{
+	width: 90%;
+	margin: auto auto;
+	padding-bottom: 10px;
+}
+
+thead {
+	position: sticky;
+	top: 0;
+}
+
+#inputText{
+	margin: auto auto;
+	margin-bottom: 10px;
+	width: 100%;
+}
+
+#input{
+	margin: auto auto;
+	padding-bottom: 10px;
+	width: 90%;
+}
+
+#currentTextHold{
+	margin: auto auto;
+	width: 90%;
+}
+	
+#currentText{
+	width: 100%;
+}
+
+#tableHold{
+	width: 90%;
+	margin: auto auto;
+	padding-bottom: 10px;
+}
+
+#footer{
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+}
